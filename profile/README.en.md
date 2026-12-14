@@ -38,7 +38,7 @@ The minimal Markdown viewer &amp; editor. Double-click and it's open, as fast as
 
 ## Why Modu
 
-| | |
+| Feature | Details |
 |---|---|
 | ⚡ **Instant** | A `.md` file is on screen about 0.12 s after a double-click; the app is ~10 MB, with no bundled browser engine |
 | ✍️ **Four modes** | Preview, live edit, source, and split view (scroll-synced) |
