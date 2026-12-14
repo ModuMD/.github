@@ -20,21 +20,18 @@
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/shot-zh-dark-1280.webp">
-  <img src="assets/shot-zh-light-1280.webp" width="760" alt="Modu 默讀的主視窗：左側檔案樹，右側渲染後的 Markdown 文件">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shot-zh-dark.webp">
+  <img src="assets/shot-zh-light.webp" width="760" alt="Modu 默讀的主視窗：左側檔案樹，右側渲染後的 Markdown 文件">
 </picture>
 
 </div>
 
 ## 實際操作
 
-**雙擊速啟，就像開記事本**：在檔案總管雙擊 `README.md`，約 0.12 秒就看到內容。
+- **雙擊速啟，就像開記事本**（左）：在檔案總管雙擊 `README.md`，約 0.12 秒就看到內容。
+- **截圖之後，Ctrl+V 就好**（右）：剪貼簿圖片自動存進資料夾，並在游標處插入圖片語法。
 
-<img src="assets/startup-zh.webp" width="760" alt="在檔案總管雙擊 README.md，Modu 立即開啟並顯示渲染後的文件">
-
-**截圖之後，Ctrl+V 就好**：剪貼簿圖片自動存進資料夾，並在游標處插入圖片語法。
-
-<img src="assets/paste-zh.webp" width="760" alt="截圖後在 Modu 按 Ctrl+V，圖片存檔並插入文件">
+<img src="assets/startup-zh.webp" width="380" alt="在檔案總管雙擊 README.md，Modu 立即開啟並顯示渲染後的文件"><img src="assets/paste-zh.webp" width="380" alt="截圖後在 Modu 按 Ctrl+V，圖片存檔並插入文件">
 
 ## 為什麼是 Modu
 

@@ -20,21 +20,18 @@ The minimal Markdown viewer &amp; editor. Double-click and it's open, as fast as
 <br>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/shot-en-dark-1280.webp">
-  <img src="assets/shot-en-light-1280.webp" width="760" alt="Modu main window: file tree on the left, rendered Markdown on the right">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/shot-en-dark.webp">
+  <img src="assets/shot-en-light.webp" width="760" alt="Modu main window: file tree on the left, rendered Markdown on the right">
 </picture>
 
 </div>
 
 ## See it in action
 
-**Opens as fast as Notepad.** Double-click `README.md` in Explorer and the rendered page appears in about 0.12 s.
+- **Opens as fast as Notepad** (left): double-click `README.md` in Explorer and the rendered page appears in about 0.12 s.
+- **Take a screenshot, press Ctrl+V** (right): the clipboard image is saved into the folder and linked at the cursor.
 
-<img src="assets/startup-en.webp" width="760" alt="Double-clicking README.md in Explorer opens Modu instantly">
-
-**Take a screenshot, press Ctrl+V.** The clipboard image is saved into the folder and linked at the cursor.
-
-<img src="assets/paste-en.webp" width="760" alt="Pressing Ctrl+V in Modu saves the screenshot and inserts it into the document">
+<img src="assets/startup-en.webp" width="380" alt="Double-clicking README.md in Explorer opens Modu instantly"><img src="assets/paste-en.webp" width="380" alt="Pressing Ctrl+V in Modu saves the screenshot and inserts it into the document">
 
 ## Why Modu
 
